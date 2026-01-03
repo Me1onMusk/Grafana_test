@@ -1,0 +1,11 @@
+spring:
+  application:
+    name=grafana:
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health, prometheus
+  endpoint:
+    prometheus:
+      enabled: true
